@@ -326,6 +326,104 @@ export const posts: Post[] = [
         resposta: "A ilha pede espaço para circular em volta. A península costuma funcionar melhor em cozinhas estreitas ou integradas."
       }
     ]
+  },
+  {
+    slug: "quarto-infantil-planejado",
+    titulo: "Quarto infantil planejado: como projetar um quarto que cresce com a criança",
+    descricao:
+      "Quarto infantil planejado: cores, iluminação, piso, móveis que mudam de função e segurança. Veja como projetar um quarto que acompanha cada fase.",
+    palavraChave: "quarto infantil planejado",
+    publicadoEm: "2026-11-26",
+    publicado: true,
+    introducao: [
+      "Quem monta o quarto de um bebê quase sempre pensa no berço, na cômoda e na cor da parede. Mas a criança cresce rápido. Em poucos anos o berço vira cama, o trocador vira escrivaninha e o quarto que era só para dormir passa a ser também lugar de brincar, estudar e receber os amigos.",
+      "Um quarto infantil planejado leva essa mudança em conta desde o primeiro desenho. A ideia não é fazer um quarto \"de criança\" que precisa ser desmontado em três anos, e sim uma base que acompanha cada fase com poucas trocas.",
+      "Sou a Renata Fidelis, designer de interiores em Feira de Santana, com pós-graduação em Design de Mobiliário, Iluminação e Neurodesign. Neste artigo, mostro como eu penso o quarto infantil por inteiro: cores, luz, piso, móveis e o que muda de uma fase para a outra."
+    ],
+    secoes: [
+      {
+        titulo: "Comece pela rotina, não pelo tema",
+        paragrafos: [
+          "O tema é a parte mais divertida de escolher, e também a que passa mais rápido. O personagem favorito aos 4 anos raramente é o mesmo aos 8.",
+          "Por isso, eu começo perguntando como a criança vive o quarto. Onde ela brinca? Onde vai estudar quando chegar a hora? Divide o quarto com um irmão? Recebe amigos para dormir? A partir dessas respostas eu defino as áreas do quarto: dormir, brincar, guardar e, mais tarde, estudar.",
+          "O tema entra nos itens fáceis de trocar: roupa de cama, quadros, almofadas, um papel de parede em uma só parede. A base, que é o que custa mais para refazer, fica neutra e duradoura."
+        ]
+      },
+      {
+        titulo: "Cores: base calma e detalhes que mudam",
+        paragrafos: [
+          "Uma base em tons suaves, como areia, off-white, verde claro ou rosa queimado, deixa o quarto mais tranquilo para o sono e combina com qualquer fase. As cores mais fortes entram nos detalhes: uma cabeceira, uma estante, os objetos de decoração.",
+          "Aqui o neurodesign ajuda bastante. Ambientes com muita informação visual, cores saturadas em todas as paredes e muitos estímulos ao mesmo tempo podem deixar a criança mais agitada na hora de dormir. Um quarto equilibrado acolhe sem cansar."
+        ]
+      },
+      {
+        titulo: "Iluminação em camadas",
+        paragrafos: [
+          "O quarto infantil pede pelo menos três tipos de luz.",
+          "A luz geral, no teto, serve para arrumar, limpar e brincar. A luz de tarefa, sobre a escrivaninha, aparece quando começam as lições de casa e precisa iluminar o papel sem fazer sombra da mão. E a luz indireta, mais baixa e quente, é a luz do fim do dia: um nicho iluminado, uma fita de LED atrás da cabeceira ou um abajur.",
+          "A luz quente e baixa à noite ajuda a criança a desacelerar antes de dormir. Já a luz fria e forte deve ficar para as atividades do dia.",
+          "Um cuidado importante: a fita de LED precisa ser de boa procedência e instalada por quem entende. No quarto de criança, segurança elétrica vem antes de qualquer efeito bonito."
+        ]
+      },
+      {
+        titulo: "Piso, tapete e revestimentos",
+        paragrafos: [
+          "A criança passa muito tempo no chão. O piso precisa ser fácil de limpar e confortável ao toque. Pisos vinílicos e laminados são escolhas comuns por serem mais quentes que o porcelanato, mas o porcelanato também funciona bem com um tapete grande e macio na área de brincar.",
+          "Nas paredes, tinta lavável faz toda a diferença nos primeiros anos. Papel de parede funciona melhor em uma parede de destaque, longe da altura das mãos pequenas."
+        ]
+      },
+      {
+        titulo: "Móveis que acompanham as fases",
+        paragrafos: [
+          "É aqui que o planejamento mais aparece. Algumas escolhas que eu uso para o quarto crescer junto com a criança:",
+          "1. Berço que vira cama. Alguns modelos se transformam em mini cama e adiam a troca do móvel.",
+          "2. Cômoda com trocador removível. Quando a fase das fraldas acaba, o trocador sai e a cômoda continua.",
+          "3. Escrivaninha com espaço previsto. Mesmo que ela só entre depois, o lugar dela e a tomada já ficam definidos no projeto.",
+          "4. Armário com interior ajustável. Prateleiras e cabideiros que mudam de altura acompanham o tamanho das roupas e a autonomia da criança.",
+          "5. Nichos e estantes baixas. No começo guardam brinquedos ao alcance da criança. Depois viram lugar de livros e coleções.",
+          "Os móveis planejados entram nessa conta como uma das peças do projeto, junto com a cama, a cadeira, o tapete e a decoração. O que importa é que tudo converse e caiba com folga para circular."
+        ]
+      },
+      {
+        titulo: "Segurança vem junto com o desenho",
+        paragrafos: [
+          "Um quarto infantil bonito precisa ser seguro. Alguns pontos que eu confiro em todo projeto:",
+          "1. Móveis altos fixados na parede, para não tombar.",
+          "2. Cantos arredondados nos móveis da altura da criança.",
+          "3. Tomadas com protetor e longe da cama.",
+          "4. Nada de cordões de cortina ao alcance.",
+          "5. Prateleiras altas só para o que a criança não deve pegar sozinha."
+        ]
+      },
+      {
+        titulo: "Como o projeto 3D ajuda a decidir",
+        paragrafos: [
+          "No projeto 3D você vê o quarto pronto antes da obra: as cores aplicadas, a luz de cada momento e a posição dos móveis. Fica mais fácil decidir entre duas paletas, testar se a escrivaninha cabe sem apertar a passagem e mostrar para a criança como vai ficar o quarto dela.",
+          "Se quiser entender como funciona o projeto feito a distância, eu explico em [projeto de interiores online](/blog/projeto-de-interiores-online)."
+        ]
+      },
+      {
+        titulo: "Conclusão",
+        paragrafos: [
+          "Um quarto infantil planejado não é o quarto mais cheio de detalhes, e sim o que funciona hoje e continua funcionando daqui a alguns anos. Base neutra, luz em camadas, piso confortável, móveis que mudam de função e segurança em cada canto.",
+          "Atendo em Feira de Santana e online, para todo o Brasil. Me conte a idade da criança e as medidas do quarto."
+        ]
+      }
+    ],
+    perguntas: [
+      {
+        pergunta: "Como fazer um quarto infantil que dure vários anos?",
+        resposta: "Com base neutra nas paredes e nos móveis maiores, e o tema nos itens fáceis de trocar, como roupa de cama, quadros e almofadas."
+      },
+      {
+        pergunta: "Qual a melhor iluminação para quarto de criança?",
+        resposta: "Luz geral no teto, luz de tarefa na escrivaninha e luz indireta quente para a noite."
+      },
+      {
+        pergunta: "Vale a pena fazer móveis planejados no quarto infantil?",
+        resposta: "Vale quando o projeto já prevê as próximas fases, como armário com interior ajustável e lugar para a escrivaninha."
+      }
+    ]
   }
 ];
 
