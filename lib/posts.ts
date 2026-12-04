@@ -424,6 +424,219 @@ export const posts: Post[] = [
         resposta: "Vale quando o projeto já prevê as próximas fases, como armário com interior ajustável e lugar para a escrivaninha."
       }
     ]
+  },
+  {
+    slug: "apartamento-na-planta-o-que-fazer",
+    titulo: "Apartamento na planta: o que fazer antes de comprar móveis",
+    descricao:
+      "Comprou apartamento na planta? Veja o que fazer antes de comprar móveis: planta executiva, prazo de personalização, marcenaria e checklist das chaves.",
+    palavraChave: "apartamento na planta o que fazer",
+    publicadoEm: "2026-12-04",
+    publicado: true,
+    introducao: [
+      "Comprar um apartamento na planta dá tempo para planejar. Entre a assinatura do contrato e a entrega das chaves, há meses para pensar em como você quer viver ali. O problema é que muita gente usa esse tempo para escolher sofá e geladeira, e deixa para depois justamente o que só dá para mudar agora.",
+      "Neste artigo, mostro o que fazer com um apartamento na planta antes de comprar qualquer móvel: os documentos que você deve pedir, o que dá para personalizar com a construtora, quando definir a marcenaria e o que conferir no dia da entrega.",
+      "Sou a Renata Fidelis, designer de interiores em Feira de Santana. Antes de desenhar ambientes, passei 23 anos desenhando móveis. Por isso eu começo pelo que a obra ainda permite mudar, e não pela decoração."
+    ],
+    secoes: [
+      {
+        titulo: "1. Peça a planta executiva à construtora",
+        paragrafos: [
+          "A planta que aparece no folheto de vendas serve para vender. Ela mostra os ambientes, mas não traz o que importa para o projeto: posição exata de tomadas, interruptores, pontos de água e esgoto, altura do forro, vigas, pilares e shafts.",
+          "Por isso, o primeiro passo é pedir a planta executiva, ou pelo menos as plantas de arquitetura, elétrica e hidráulica da sua unidade. Algumas construtoras entregam esse material no portal do cliente; outras enviam quando você pede.",
+          "Com essas plantas, o projeto de interiores sai das medidas reais do seu apartamento, e não de uma estimativa."
+        ]
+      },
+      {
+        titulo: "2. Use o prazo de personalização a seu favor",
+        paragrafos: [
+          "Muitas construtoras abrem um período para o comprador pedir mudanças na unidade antes do acabamento. O que pode ser alterado, o custo e a data limite mudam de empresa para empresa, então vale perguntar logo no começo da obra.",
+          "Os pedidos que mais fazem diferença depois:",
+          "1. Tomadas e pontos de luz no lugar onde os móveis vão ficar, e não onde a planta padrão colocou.",
+          "2. Ponto de iluminação no teto pensado para a mesa de jantar e para a cama.",
+          "3. Pontos de água e esgoto revistos se a cozinha ou a lavanderia vão mudar de desenho.",
+          "4. Rebaixo de gesso já previsto nos ambientes que vão receber iluminação indireta.",
+          "Mudar uma tomada no papel custa pouco. Mudar depois do piso e da pintura prontos significa quebrar, refazer e repintar."
+        ]
+      },
+      {
+        titulo: "3. Defina a marcenaria antes do acabamento",
+        paragrafos: [
+          "A marcenaria é a parte do apartamento que mais depende das medidas e dos pontos de instalação. Quando o projeto dos móveis planejados fica pronto antes do acabamento, ele avisa a obra do que precisa: a tomada que vai ficar dentro do nicho da TV, o ponto da coifa, o espaço da geladeira, o reforço na parede para a prateleira.",
+          "Isso não quer dizer contratar o marceneiro meses antes da entrega. Quer dizer ter o projeto de interiores pronto, com planta e detalhamento, para que os pedidos à construtora e o orçamento da marcenaria saiam do mesmo desenho.",
+          "Se quiser entender o que entra em um projeto e quanto ele custa, eu explico em [quanto custa um projeto de interiores](/blog/quanto-custa-projeto-de-interiores)."
+        ]
+      },
+      {
+        titulo: "4. Pense o apartamento inteiro, não um cômodo por vez",
+        paragrafos: [
+          "Em apartamento novo, é comum resolver a cozinha primeiro e o resto \"quando der\". O risco é a sala ganhar um tom de madeira que não conversa com a cozinha integrada, ou a iluminação de um ambiente brigar com a do outro.",
+          "No projeto de interiores do apartamento completo, a paleta, os materiais e a luz são definidos juntos. Você pode executar em etapas, mas cada etapa segue o mesmo plano."
+        ]
+      },
+      {
+        titulo: "O que esperar para comprar",
+        paragrafos: [
+          "Promoção de sofá, mesa ou geladeira aparece o ano inteiro, e é tentador comprar antes da entrega. Só que cada uma dessas peças tem medida, e a medida precisa caber no apartamento real, com a porta, a circulação e as tomadas no lugar.",
+          "Antes de comprar, espere ter três coisas:",
+          "1. O layout do ambiente, com a posição de cada móvel e o espaço para circular em volta.",
+          "2. As medidas dos nichos da marcenaria onde a peça vai entrar, como a geladeira, o forno e a TV.",
+          "3. A paleta de cores e materiais, para o sofá e a mesa conversarem com a madeira e o piso.",
+          "Com o projeto em mãos, você compra na promoção com segurança, porque já sabe a largura máxima do sofá e a altura que cabe no nicho da geladeira."
+        ]
+      },
+      {
+        titulo: "5. Meça de novo na entrega das chaves",
+        paragrafos: [
+          "Mesmo com a planta executiva em mãos, a obra pronta pode ter pequenas diferenças: uma parede fora de esquadro, uma tomada que mudou de lugar, um pilar um pouco maior. Por isso, na entrega das chaves, as medidas são conferidas no local antes de a marcenaria fabricar qualquer peça.",
+          "É essa conferência que evita o armário que não fecha e o nicho que ficou curto para a geladeira."
+        ]
+      },
+      {
+        titulo: "6. Quanto tempo leva do projeto à montagem",
+        paragrafos: [
+          "O tempo total depende do tamanho do apartamento e da agenda do marceneiro. A sequência, porém, é sempre a mesma:",
+          "1. Projeto de interiores com 3D, planta e detalhamento.",
+          "2. Pedidos de personalização à construtora, dentro do prazo dela.",
+          "3. Orçamento da marcenaria com o projeto em mãos.",
+          "4. Conferência das medidas na entrega das chaves.",
+          "5. Fabricação e montagem.",
+          "Quem começa o projeto durante a obra chega à entrega das chaves com o orçamento fechado e a marcenaria pronta para começar. Quem deixa para depois costuma morar meses com caixas no chão."
+        ]
+      },
+      {
+        titulo: "Checklist para a entrega das chaves",
+        paragrafos: [
+          "Leve esta lista no dia da vistoria:",
+          "1. Planta do projeto de interiores impressa ou no celular.",
+          "2. Conferir se as tomadas e pontos pedidos na personalização estão no lugar.",
+          "3. Medir as paredes onde vão os móveis planejados.",
+          "4. Testar todas as tomadas e interruptores.",
+          "5. Conferir pontos de água, esgoto e gás da cozinha e da lavanderia.",
+          "6. Anotar e fotografar tudo o que precisa de ajuste pela construtora."
+        ]
+      },
+      {
+        titulo: "Conclusão",
+        paragrafos: [
+          "Um apartamento na planta é a melhor chance de acertar a casa antes da obra terminar. Peça a planta executiva, use o prazo de personalização, defina a marcenaria antes do acabamento e confira as medidas na entrega. Assim os móveis chegam para encaixar, e não para improvisar.",
+          "Atendo em Feira de Santana e online, para todo o Brasil. Mande a planta do seu apartamento e me conte em que fase está a obra."
+        ]
+      }
+    ],
+    perguntas: [
+      {
+        pergunta: "Quando devo começar o projeto de interiores de um apartamento na planta?",
+        resposta: "Durante a obra, antes do prazo de personalização da construtora, para que tomadas e pontos já saiam no lugar certo."
+      },
+      {
+        pergunta: "O que pedir à construtora antes da entrega?",
+        resposta: "A planta executiva ou as plantas de arquitetura, elétrica e hidráulica da unidade, e as regras e o prazo da personalização."
+      },
+      {
+        pergunta: "Posso fechar a marcenaria antes de receber as chaves?",
+        resposta: "Pode fechar o orçamento com o projeto pronto, mas a fabricação só começa depois de conferir as medidas no apartamento entregue."
+      }
+    ]
+  },
+  {
+    slug: "orcamento-de-moveis-planejados",
+    titulo: "Orçamento de móveis planejados: 5 perguntas para fazer ao marceneiro",
+    descricao:
+      "Orçamento de móveis planejados: o que perguntar ao marceneiro sobre projeto, MDF, ferragens, o que está incluso, prazo e garantia antes de fechar.",
+    palavraChave: "orçamento de móveis planejados",
+    publicadoEm: "2026-12-04",
+    publicado: true,
+    introducao: [
+      "Quem já pediu orçamento de móveis planejados a três marceneiros conhece a cena: três valores muito diferentes para o mesmo ambiente. Um parece caro demais, outro parece bom demais, e fica difícil saber quem está certo.",
+      "Na maioria das vezes, ninguém está errado. Cada um orçou uma casa diferente, porque cada um imaginou medidas, materiais e acabamentos do seu jeito.",
+      "Sou a Renata Fidelis, designer de interiores e projetista de móveis planejados em Feira de Santana, com 23 anos de marcenaria. Neste artigo, reúno as 5 perguntas que eu recomendo fazer antes de fechar qualquer orçamento, e mostro por que todas ficam mais fáceis quando o projeto já está pronto."
+    ],
+    secoes: [
+      {
+        titulo: "1. O orçamento segue um projeto com medidas?",
+        paragrafos: [
+          "Essa é a pergunta que organiza todas as outras.",
+          "Sem planta e sem vista cotada, que é o desenho de cada parede com todas as medidas marcadas, cada marceneiro orça a partir da própria interpretação. Um conta com gaveteiro, outro com prateleira. Um faz o armário até o teto, outro para no meio. O preço muda, e a comparação deixa de fazer sentido.",
+          "Quando todos recebem o mesmo projeto, a conversa muda. Você passa a comparar preço, prazo e qualidade de execução, e não ideias diferentes de cozinha ou de quarto.",
+          "Pergunte também quem vai tirar as medidas finais no local antes da produção. A medida conferida na obra, com piso e parede prontos, é a que vale."
+        ]
+      },
+      {
+        titulo: "2. Quais materiais entram em cada parte do móvel?",
+        paragrafos: [
+          "O MDF é a chapa de madeira reconstituída usada na maior parte dos móveis planejados. Mas não existe um MDF só. Ele muda de espessura, de marca e de acabamento, e cada parte do móvel pode usar uma chapa diferente.",
+          "Peça para o orçamento dizer, parte por parte:",
+          "1. A espessura e a marca do MDF da caixa, que é a estrutura do armário.",
+          "2. A espessura e o acabamento das portas e frentes de gaveta.",
+          "3. O material do fundo dos armários.",
+          "É comum um orçamento mais barato usar uma chapa mais fina na caixa ou um fundo mais frágil. Por fora, o móvel parece igual. Com o tempo, a diferença aparece em prateleiras que envergam e portas que desalinham."
+        ]
+      },
+      {
+        titulo: "3. Quais ferragens estão no preço?",
+        paragrafos: [
+          "As ferragens são as peças que fazem o móvel funcionar: dobradiças, corrediças de gaveta, puxadores e sistemas de abertura.",
+          "Corrediça telescópica é o trilho que deixa a gaveta abrir por inteiro. Dobradiça com amortecedor é a que fecha a porta devagar, sem bater. Os dois fazem muita diferença no uso diário.",
+          "É aqui que o orçamento barato costuma economizar. Pergunte a marca e o modelo de cada ferragem e se elas estão incluídas no valor. Uma marcenaria bonita com ferragem fraca perde qualidade rápido."
+        ]
+      },
+      {
+        titulo: "4. O que está incluso e o que fica de fora?",
+        paragrafos: [
+          "Um valor só faz sentido quando você sabe o que ele cobre. Confira item por item:",
+          "1. Frete e transporte até a sua casa.",
+          "2. Montagem e instalação.",
+          "3. Tampos e pedras das bancadas.",
+          "4. Iluminação embutida nos móveis, como fitas de LED em nichos e armários.",
+          "5. Puxadores e acessórios internos, como cestos, divisórias e cabideiros.",
+          "O que fica de fora do orçamento não desaparece. Vira gasto depois, muitas vezes no meio da obra, quando não dá mais para negociar com calma."
+        ]
+      },
+      {
+        titulo: "5. Prazo e garantia estão no contrato?",
+        paragrafos: [
+          "Peça por escrito a data de entrega, a data de instalação e o prazo de garantia dos móveis e das ferragens.",
+          "Combinado de boca não protege ninguém. Com o contrato, você sabe o que esperar, o marceneiro sabe o que entregar e qualquer ajuste depois tem uma base clara.",
+          "Vale perguntar também como funciona a assistência se uma porta desalinhar ou uma corrediça falhar nos primeiros meses."
+        ]
+      },
+      {
+        titulo: "Por que o projeto vem antes do orçamento",
+        paragrafos: [
+          "Repare que quase todas as perguntas ficam simples quando o projeto existe.",
+          "Com o projeto pronto, você já tem o layout de cada ambiente, as medidas, as cores, os materiais, os pisos, os revestimentos e a iluminação definidos. O marceneiro recebe tudo isso e orça exatamente o que foi desenhado.",
+          "Isso traz três vantagens:",
+          "1. Comparação justa. Todo marceneiro orça a mesma casa, e você compara preço de verdade.",
+          "2. Menos surpresa na obra. Tomadas, pontos de água, eletrodomésticos e iluminação já estão previstos no papel.",
+          "3. Liberdade para escolher. O projeto é seu. Você executa com o marceneiro que oferecer a melhor proposta.",
+          "E como eu penso o ambiente por inteiro, e não só os móveis, a marcenaria conversa com o piso, com a cor das paredes e com a luz de cada canto. O móvel deixa de ser uma peça solta e passa a fazer parte da casa.",
+          "Se quiser entender valores e prazos do projeto, eu explico em [quanto custa um projeto de interiores](/blog/quanto-custa-projeto-de-interiores). Se o ambiente for a cozinha, veja também [o que definir antes de chamar o marceneiro](/blog/projeto-de-cozinha-planejada)."
+        ]
+      },
+      {
+        titulo: "Conclusão",
+        paragrafos: [
+          "Um orçamento de móveis planejados só é bom quando você sabe exatamente o que está comprando. Pergunte sobre o projeto, os materiais, as ferragens, o que está incluso e o que está no contrato.",
+          "Com essas respostas na mão, e com um projeto que todos sigam, a escolha deixa de ser um palpite e vira uma decisão segura.",
+          "Atendo em Feira de Santana e online, para todo o Brasil. Antes de fechar os móveis, faça o projeto."
+        ]
+      }
+    ],
+    perguntas: [
+      {
+        pergunta: "Por que os orçamentos de móveis planejados variam tanto?",
+        resposta: "Porque, sem um projeto com medidas, cada marceneiro orça um móvel diferente, com materiais e acabamentos diferentes."
+      },
+      {
+        pergunta: "O que deve constar no orçamento de móveis planejados?",
+        resposta: "Medidas, espessura e marca do MDF de cada parte, ferragens, o que está incluso (frete, instalação, pedras, iluminação), prazo e garantia."
+      },
+      {
+        pergunta: "Preciso de projeto antes de pedir orçamento?",
+        resposta: "Não é obrigatório, mas com o projeto pronto todos orçam a mesma coisa e você compara preço de verdade."
+      }
+    ]
   }
 ];
 
